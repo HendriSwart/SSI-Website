@@ -1,0 +1,4 @@
+# Netlify redirects
+# The live site's historical slug spells "Cruz" as "Cluz" — that slug is canonical.
+# Redirect the correctly spelled variant to it.
+/live-sales-map-ponta-de-cruz  /live-sales-map-ponta-de-cluz  301
